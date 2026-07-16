@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    display: flex; 
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px 60px;
+    border-bottom: 1px solid #ececec;
+}
+.search{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 650px;
+    margin: 0px 30px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.location{
+    padding: 12px 16px;
+    /* margin-right:50px  ; */
+    border-right: 1px solid #d9d9d9;
+    white-space: nowrap;
+
+}
+.text{
+    flex: 1;
+    padding: 12px 16px;
+    color: #9c9c9c;
+}
+
+.links{
+    display: flex;
+    gap: 24px;
+    white-space: nowrap;
+    font-weight: 600;
+}
+.links a{
+    color: #1c1c1c;
+    text-decoration: none;
+}
+.breadcrumb{
+    margin-top: 18px;
+    font-size: 14px;
+    color: #9c9c9c;
+    margin-left: 20px;
+}
+.breadcrumb a{
+    color: #9c9c9c;
+    text-decoration: none;
+}
+.breadcrumb span{
+    color: #c9c9c9;
+}
+.filter-row{
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    margin-left: 20px;
+}
+.filter-row button{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border: 1px solid #d9d9d9;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #fff;
+    cursor: pointer;
+}
+.inspiration{
+    background: #f5f5f5;
+    padding: 40px 60px;
+
+}
+.inspiration h2{
+    font-size: 28px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.inspiration-row{
+    display: flex;
+    gap: 34px;
+    overflow-x:auto ;
+    justify-content: center;
+}
+.inspiration-item{
+    text-align: center;
+    flex-shrink: 0;
+    font-size: 100px;
+}
+.inspiration-item .pizza{
+    background:#f6c453;
+}
+.inspiration-item .burger{
+    background:#d9d9d9;
+}
+.inspiration-item .veg{
+    background:#e8e8e8;
+}
+.inspiration-item .rolls{
+    background:#3a2a20;
+}
+.inspiration-item .cake{
+    background:#f7b5cf;
+}
+.inspiration-item .paneer{
+    background:#1c1c1c;
+}
+
+.inspiration-item .circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+.inspiration-item p{
+    font-weight: 600;
+    font-size: 20px;
+}
