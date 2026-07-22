@@ -6,69 +6,216 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment 10 - Zomato</title>
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 
 <body>
     <header>
-        <div class="navbar">
-
-            <div class="logo">
-                <img src="/images/logo.png" width="150px" alt="">
-            </div>
-            <div class="search">
-                <div class="location">📍 Bhuj ▾</div>
-                <div class="text">🔍 Search for restaurant, cuisine or a dish</div>
-            </div>
-            <div class="links">
-                <a href="#">Log in</a>
-                <a href="#">Sign up</a>
-            </div>
-        </div>
-        <div class="breadcrumb">
-            <a href="#">Home /</a>
-            <a href="#">India /</a>
-            <span>Bhuj Restaurants</span>
-        </div>
-        <div class="filter-row">
-            <button>⚙ Filters</button>
-            <button>Pure Veg</button>
-            <button>Cuisines ▾</button>
+        <div class="container">
+            <nav>
+                <div class="logo"><img src="/images/logo.png" width="150px" alt="">
+                </div>
+                <div class="searchbox">
+                    <div class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Bhuj</span>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search for restaurant, cuisine or dish">
+                    </div>
+                </div>
+                <div class="navlinks">
+                    <a href="#">Log in</a>
+                    <a href="#">Sign up</a>
+                </div>
+            </nav>
         </div>
     </header>
-    <section class="inspiration">
-        <h2>Inspiration for your first order</h2>
-        <div class="inspiration-row">
-            <div class="inspiration-item">
-                <div class="circle pizza">🍕</div>
-                <p>Pizza</p>
-            </div>
-            <div class="inspiration-item">
-                <div class="circle burger">🍔</div>
-                <p>Burger</p>
-            </div>
-            
-            <div class="inspiration-item">
-                <div class="circle veg">🍛</div>
-                <p>Veg Meal</p>
-            </div>
-            
-            <div class="inspiration-item">
-                <div class="circle rolls">🌯</div>
-                <p>Rolls</p>
-            </div>
-            
-            <div class="inspiration-item">
-                <div class="circle cake">🎂</div>
-                <p>Cake</p>
-            </div>
-            
-            <div class="inspiration-item">
-                <div class="circle paneer">🍲</div>
-                <p>Paneer</p>
-            </div>
-            
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="#">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="#">India</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span class="current">Bhuj Restaurants</span>
         </div>
     </section>
+    <section class="filters">
+        <div class="container">
+            <button class="fltrbtn">
+                <i class="fa-solid fa-sliders"></i>
+                Filters
+            </button>
+            <button class="fltrbtn">
+                Pure Veg
+            </button>
+            <button class="fltrbtn">
+                Cuisines
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </div>
+    </section>
+    <section class="inspiration">
+        <div class="container">
+            <h2>Inspiration for your first order</h2>
+            <div class="foodlist">
+                <div class="fooditem">
+                    <img src="images/pizza.avif" alt="">
+                    <p>Pizza</p>
+                </div>
+                <div class="fooditem">
+                    <img src="images/burger.avif" alt="">
+                    <p>Burger</p>
+                </div>
+                <div class="fooditem">
+                    <img src="images/veg.avif" alt="">
+                    <p>Veg Meal</p>
+                </div>
+                <div class="fooditem">
+                    <img src="images/rolls.avif" alt="">
+                    <p>Rolls</p>
+                </div>
+                <div class="fooditem">
+                    <img src="images/cake.avif" alt="">
+                    <p>Cake</p>
+                </div>
+                <div class="fooditem">
+                    <img src="images/paneer.avif" alt="">
+                    <p>Paneer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="restaurants">
+        <div class="container">
+            <h2>Bhuj Restaurants</h2>
+            <div class="restaurantgrid">
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/burger.avif" alt="">
+                        <span class="offer">₹100 OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>Burger Singh</h3>
+                            <span class="rating">4.2 ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>Burger, Fast Food</p>
+                            <span>₹150 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>30 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/pizza.avif" alt="">
+                        <span class="offer">30% OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>Domino's Pizza</h3>
+                            <span class="rating ratinglow">3.4 ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>Pizza, Italian, Pasta, Fast Food</p>
+                            <span>₹200 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>24 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/veg.avif" alt="">
+                        <span class="offer">30% OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>Desi Stuff</h3>
+                            <span class="rating">4.4 ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>North Indian, Street Food</p>
+                            <span>₹300 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>34 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/rolls.avif" alt="">
+                        <span class="offer">30% OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>Murgoo Meals</h3>
+                            <span class="rating ratingnew">New ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>Rolls, Barbeque, Fast Food</p>
+                            <span>₹150 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>25 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/paneer.avif" alt="">
+                        <span class="offer">30% OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>JFC - Jalaram Food Corner</h3>
+                            <span class="rating">4.0 ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>Street Food, Desi</p>
+                            <span>₹200 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>30 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="cardimg">
+                        <img src="/images/cake.avif" alt="">
+                        <span class="offer">20% OFF</span>
+                    </div>
+                    <div class="cardcontent">
+                        <div class="toprow">
+                            <h3>Cakes Delight</h3>
+                            <span class="rating">4.4 ★</span>
+                        </div>
+                        <div class="middlerow">
+                            <p>Cake, Pastries, Bakery Items</p>
+                            <span>₹150 for one</span>
+                        </div>
+                        <div class="bottomrow">
+                            <span>30 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
 </body>
 
 </html>
